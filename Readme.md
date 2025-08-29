@@ -7,7 +7,6 @@ These are all ways to grab HTML elements using JavaScript, but they work differe
 
 2.How do you create and insert a new element into the DOM?
 
-         Creating and adding an element to your webpage is a two-step process:
 1.	Create It: First, you make the element in JavaScript's memory using document.createElement().
 1.	const myDiv = document.createElement('div'); myDiv.textContent = 'Hello World!'; 
 
